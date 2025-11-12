@@ -97,7 +97,7 @@ target: Cloud2code
 3. Does the new sync feature have an advantage on the sync time? 
 ***
 # Task 3
-##Question 1
+## Question 1
 ```
 ---
 description: Explain how to set up and monitor StackSync AI Connector in StackBuilder.  
