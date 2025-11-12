@@ -30,7 +30,7 @@ In case of metadata errors, try the following fixes:
 * Verify the 'metadata.json' for errors
 * Check for missing fields such as ai_index or clusters
 * Provide the missing fields  
-## Sync Failures
+### Sync Failures
 * Check for network issues
 * Make sure that you're using the latest version of StackSync AI Connector
 * Manually sync using the async webhook trigger
