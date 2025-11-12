@@ -127,7 +127,7 @@ As you are aware that Paul is on leave today, I'll be addressing the issues for 
 # Task 5
 Hi @reviewer,  
 Greetings! 
-Thank you for your valuable feedback! I will definitely get the changes added as per the  Style Guide by EOD. Also, it would be great if you could provide me with some examples to refer. Thank you once again!
+Thank you for your valuable feedback! I will definitely get the changes incorporated as per the Style Guide by EOD. Also, it would be great if you could provide me with some examples to refer. Thank you once again!
 
 ***
 
