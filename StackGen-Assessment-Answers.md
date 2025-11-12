@@ -20,9 +20,8 @@ StackSync AI Connector syncs config changes from appStack to Cloud2Code, which t
 
 ## Set Up & Usage
 * Access your appStack
-* Verify the metadata
-* Tap on Run AI Sync
-* Monitor the sync using StackBuilder
+* Tap on Run AI Sync to start synching
+* Open StackBuilder to monitor the sync details
 
 ## Troubleshooting
 ### Metadata Errors
@@ -46,7 +45,7 @@ target: Cloud2code
 ###### Questions
 1. Apart from the metadata missing the ai_index value and clusters, what else can cause errors?
 2. Does the sync only happen when the Run AI Sync is pressed? Or does it have a mechanism to auto sync on certain intervals?
-3. Does the new sync feature have an advantage on the sync time? 
+3. Does the new sync feature have an advantage on the sync time?
 
 ***
 
@@ -69,10 +68,9 @@ product_version: '1.0'
 ## Overview   
 StackSync AI Connector is an Ai-powered integrated feature that synchronises the configuration changes that happens in appStack to Cloud2Code so that both remain up-to-date. StackSync also supports sync monitoring with the help of a tool named StackBuilder. StackBuilder helps real time monitoring so that the users can check whether that sync was proper or look for last sync details.  
 ## Set Up & Usage
-* Access your appStack
-* Verify the metadata
-* Tap on Run AI Sync
-* Monitor the sync using StackBuilder
+* The first step is to Access your appStack. Use your credentials to log in to your space. 
+* Tap on Run AI Sync button on your screen to start synching the data. You will be able to see the sync status once the button is tapped.
+* You can monitor the sync using the StackBuilder app. The interface of the app has several options to choose your desired type of monitoring method.
 
 ## Troubleshooting
 ### Metadata Errors
