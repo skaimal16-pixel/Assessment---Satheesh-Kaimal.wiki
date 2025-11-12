@@ -42,7 +42,7 @@ source: appstack
 target: Cloud2code
 ---
 ```
-###### Questions
+#### Questions
 1. Apart from the metadata missing the ai_index value and clusters, what else can cause errors?
 2. Does the sync only happen when the Run AI Sync is pressed? Or does it have a mechanism to auto sync on certain intervals?
 3. Does the new sync feature have an advantage on the sync time?
@@ -91,7 +91,7 @@ source: appstack
 target: Cloud2code
 ---
 ```
-###### Questions
+#### Questions
 1. Apart from the metadata missing the ai_index value and clusters, what else can cause errors?
 2. Does the sync only happen when the Run AI Sync is pressed? Or does it have a mechanism to auto sync on certain intervals?
 3. Does the new sync feature have an advantage on the sync time? 
@@ -113,9 +113,9 @@ product_version: '1.0'
 ---
 ```
 ## Question 2. 
-Setting the ai_index to true makes it appear during search results using keywords.  
+ai_index is used make the document appear (if set to true) during searches based on the keywords used.  
 Cluster field is used to group or club documents that share a common group.  
-read_time displays the approximate time that it takes for a user to read the document.  
+read_time displays the approximate time that is required for a user to read the document.  
 
 ***
 # Task 4
