@@ -91,7 +91,7 @@ source: appstack
 target: Cloud2code
 ---
 ```
-#### Questions
+## Questions
 1. Apart from the metadata missing the ai_index value and clusters, what else can cause errors?
 2. Does the sync only happen when the Run AI Sync is pressed? Or does it have a mechanism to auto sync on certain intervals?
 3. Does the new sync feature have an advantage on the sync time? 
